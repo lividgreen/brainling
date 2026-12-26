@@ -25,7 +25,7 @@ The word list, which checks a creature's name and description, is changed too: w
 
 ## The music
 
-The music is written for the game and played by recorded instruments.
+The music is written for the game and played by recorded instruments and a synthesiser.
 
 | Instruments | By | Licence |
 | --- | --- | --- |
@@ -38,4 +38,4 @@ The music is written for the game and played by recorded instruments.
 | [FreePats](https://github.com/freepats) hang and world percussion | The FreePats project | CC0 1.0 |
 | [Musical Instrument Samples](https://theremin.music.uiowa.edu) guitar and alto flute | The University of Iowa | Free for any project |
 
-Some sounds are made with the synthesiser [Surge XT](https://surge-synthesizer.github.io).
+The synthesiser is [Surge XT](https://surge-synthesizer.github.io).
