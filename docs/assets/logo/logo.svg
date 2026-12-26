@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="160" height="160" role="img" aria-labelledby="t">
+  <title id="t">Brainling logo: a low-poly orange creature with white ears on a green lawn</title>
+  <defs><clipPath id="c"><rect x="24" y="24" width="976" height="976" rx="190"/></clipPath></defs>
+  <rect width="1024" height="1024" rx="212" fill="#eaf6df"/>
+  <g clip-path="url(#c)">
+    <rect width="1024" height="1024" fill="#55993c"/>
+    <path fill="#4b8a34" d="M0 0h330l-40 260-290-20zM620 40l404 20v240l-440-30zM0 520l240 30-50 270-190-20zM700 560l324 10v270l-350-20z"/>
+    <path fill="#62a746" d="M330 0h290l-36 270-294-10zM250 820l430 10-20 194H210z"/>
+    <ellipse cx="640" cy="850" rx="300" ry="90" fill="#3c742b"/>
+    <!-- feet -->
+    <path fill="#e8e9f0" d="M262 806l58 26-8 58-60 4-10-40zM762 790l-52 22 6 50 48-10 6-34z"/>
+    <!-- ears -->
+    <path fill="#fff" d="M236 146l256 142-84 80z"/><path fill="#cfd0de" d="M236 146l172 222-70 34z"/>
+    <path fill="#fff" d="M868 224L590 300l100 110z"/><path fill="#cfd0de" d="M868 224L690 410l-6 40z"/>
+    <!-- body -->
+    <path fill="#ffb070" d="M540 270l110 70 70 160 82 150-60 190-196 100-196-60-104-120-14-200 80-150 90-60z"/>
+    <path fill="#ffa862" d="M232 560l128 100 190 40 166-50 86 0-60 190-196 100-196-60-104-120z"/>
+    <path fill="#e8954f" d="M550 700l166-50 86 0-60 190-196 100z"/>
+    <path fill="#d98645" d="M716 650l86 0-60 190-76 40z"/>
+    <path fill="#f39c55" d="M360 660l190 40-4 240-134-40z"/>
+    <path fill="#ffb878" d="M540 270l110 70-120 90-110-86z"/>
+    <!-- muzzle -->
+    <path fill="#e2914d" d="M356 604l146-70 160 10 56-40-60 134-164 42z"/>
+    <path fill="#c97a3c" d="M356 604l138 76 164-42-164 20z"/>
+    <!-- eyes -->
+    <path fill="#fff" d="M430 362l58 24 26 58-24 60-60 26-58-24-26-60 24-58z"/>
+    <path fill="#fff" d="M606 384l58 24 24 58-24 60-58 24-58-24-24-60 24-58z"/>
+    <path fill="#1b1d2b" d="M430 396l36 14 14 36-14 36-36 14-34-14-14-36 14-36z"/>
+    <path fill="#1b1d2b" d="M606 416l36 14 14 36-14 36-36 14-36-14-14-36 14-36z"/>
+    <path fill="#fff" d="M412 420l24 20-32 4zM590 440l24 20-32 4z"/>
+  </g>
+</svg>

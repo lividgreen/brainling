@@ -1,0 +1,86 @@
+name: release
+
+# A pushed tag v* checks the pages, creates the GitHub Release from the tag's section of
+# CHANGELOG.md, then tells www.livid.work, which records the release on the project card and
+# publishes https://brainling.livid.work at the tag.  The dispatch is a job of this run and not an
+# `on: release` workflow: a Release created with GITHUB_TOKEN fires no other workflow.
+# workflow_dispatch with a tag resends the announcement for a release that already exists.
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "The release tag (vX.Y.Z); its Release is created if missing"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+env:
+  TAG: ${{ github.event.inputs.tag || github.ref_name }}
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ env.TAG }}
+      - name: The pages, and the tag's section of CHANGELOG.md
+        run: python3 tests/check.py "$TAG"
+      - name: The section becomes the notes
+        run: |
+          awk -v tag="$TAG" '
+            /^## / {
+              on = (substr($0, 4, length(tag)) == tag && substr($0, 4 + length(tag), 1) ~ /^ ?$/)
+              next
+            }
+            on { print }
+          ' CHANGELOG.md > notes.md
+          if ! grep -q "[^[:space:]]" notes.md; then
+            echo "::error file=CHANGELOG.md::the section of $TAG is empty; the release needs its notes"
+            exit 1
+          fi
+          cat notes.md
+      - name: The GitHub Release, unless it already exists
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view "$TAG" > /dev/null 2>&1; then
+            echo "release $TAG exists; left as it is"
+          else
+            gh release create "$TAG" --title "$TAG" --notes-file notes.md
+          fi
+
+  announce:
+    needs: release
+    runs-on: ubuntu-latest
+    steps:
+      - name: Read the release back
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh release view "$TAG" --json name,url,publishedAt,tagName > release.json
+      - name: Tell www.livid.work (repository_dispatch project-release)
+        env:
+          GH_TOKEN: ${{ secrets.WWW_DISPATCH_TOKEN }}
+          PROJECT: ${{ github.event.repository.name }}
+          WWW_REPO: lividgreen/www.livid.work
+        run: |
+          jq --arg project "$PROJECT" '{
+            event_type: "project-release",
+            client_payload: {
+              project: $project,
+              tag: .tagName,
+              name: .name,
+              url: .url,
+              published_at: .publishedAt
+            }
+          }' release.json > dispatch.json
+          cat dispatch.json
+          gh api --method POST "repos/$WWW_REPO/dispatches" --input dispatch.json
