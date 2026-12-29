@@ -9,11 +9,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LINK = re.compile(r"!?\[[^\]]*\]\(([^)\s]+)\)")
-# What the site's generator writes itself, so site/ must not hold it.
+# What the site's generator writes at the root itself, so site/ must not hold it.
 RESERVED = re.compile(
-    r"(index\.html|404\.html|_headers|_redirects|_astro/.*|docs/.*|changelog/.*|robots\.txt|llms.*\.txt"
-    r"|sitemap.*|favicon\.svg|logo\.svg|og\..*)"
+    r"(index\..*|404\..*|(docs|changelog|plugins)(\..*)?|robots\.txt|llms.*\.txt|sitemap.*"
+    r"|favicon\.svg|logo\.svg|og\..*|_.*)"
 )
+FROM_THE_SITE = {"favicon.svg", "logo.svg"}  # what a page here may use of it
+MAX_BYTES = 25 * 1024 * 1024
 # The site's rules let a page load and call its own host alone, and run no script written into it.
 INLINE = re.compile(r"<script(?![^>]*\ssrc=)|\son[a-z]+\s*=|javascript:", re.I)
 OTHER_HOST = re.compile(r"""(?:https?:)?//[a-z0-9-]+\.[a-z0-9.-]+""", re.I)
@@ -47,10 +49,20 @@ def check_card(card: Path) -> None:
 
 
 def check_site(site: Path) -> None:
-    for file in sorted(p for p in site.rglob("*") if p.is_file()):
-        name = file.relative_to(site).as_posix()
-        if RESERVED.fullmatch(name):
-            faults.append(f"site/{name}: the site's generator writes this file")
+    for file in sorted(site.rglob("*")):
+        parts = file.relative_to(site).parts
+        name = "/".join(parts)
+        if len(parts) == 1 and RESERVED.fullmatch(name):
+            faults.append(f"site/{name}: the site's generator writes this name")
+        if parts[-1].startswith(".") and parts[-1] != ".well-known":
+            faults.append(f"site/{name}: a hidden file")
+        if file.is_symlink():
+            faults.append(f"site/{name}: a symbolic link")
+            continue
+        if not file.is_file():
+            continue
+        if file.stat().st_size > MAX_BYTES:
+            faults.append(f"site/{name}: larger than 25 MiB")
         if file.suffix not in (".html", ".css", ".js", ".svg"):
             continue
         text = file.read_text(encoding="utf-8")
@@ -59,9 +71,9 @@ def check_site(site: Path) -> None:
         for host in OTHER_HOST.findall(text):
             faults.append(f"site/{name}: an address of another host: {host}")
         if file.suffix == ".html":
-            for target in re.findall(r"""(?:href|src)="(/[^"#?]*)""", text):
-                if not (site / target[1:]).exists() and not RESERVED.fullmatch(target[1:]):
-                    faults.append(f"site/{name}: no such file: {target}")
+            for target in re.findall(r"""(?:href|src)="/([^"#?]*)""", text):
+                if not (site / target).exists() and target not in FROM_THE_SITE:
+                    faults.append(f"site/{name}: no such file: /{target}")
 
 
 pages = [ROOT / "README.md", ROOT / "CHANGELOG.md", ROOT / "REPORT-API.md", *sorted((ROOT / "docs").glob("*.md"))]

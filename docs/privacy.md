@@ -42,6 +42,9 @@ To open the page the game makes a pass that says that it comes from the game.
 It is the same for every copy of the game but for the time, the version and a code made from the creature's line, and it does not say which phone it comes from.
 
 **How long it is kept:** I delete a report when I have dealt with it, after 90 days at the latest.
+Cloudflare also keeps two things for me: how many reports came in on a day, and a code made from each report, which stops it from being sent twice.
+The code is deleted soon after, though a copy can be restored for up to 30 days.
+Neither holds the creature's words or says who sent the report.
 
 **Your rights:** you can ask me what I hold about you, and to correct or delete it, and you can complain to the data protection authority of your country.
 A report says nothing about who sent it, so to find yours I need its words and the day.

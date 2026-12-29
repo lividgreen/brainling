@@ -20,13 +20,17 @@ function fromGame() {
 
 const body = (report, answer) => JSON.stringify({ token: report.token, n: report.n, reply: report.reply, answer });
 
-/** What to tell the player when a report was not taken. */
-function problemOf(status, error) {
-  if (error === 'token_old') return 'This page is too old. Go back to the game and tap Report again.';
-  if (error === 'token_ahead') return 'It didn’t go out. Check the date on your phone, then tap Report again in the game.';
-  if (status === 429) return 'Many reports are coming in. Wait a minute, then press Send again.';
-  return 'It didn’t go out. Please try again later.';
-}
+const LATER = 'It didn’t go out. Please try again later.';
+
+/** What to tell the player when a report was not taken, by the Worker's code; `over`: this page can't send it any more. */
+const PROBLEMS = {
+  many: { say: 'Many reports are coming in. Wait a minute, then press Send again.' },
+  token_ahead: { say: 'It didn’t go out. Check the date on your phone, then tap Report again in the game.', over: true },
+  token_old: { say: 'This page is too old. Go back to the game and tap Report again.', over: true },
+  used: { say: 'This report has already arrived. Close this page to go back to your creature.', over: true },
+  day_full: { say: 'Too many reports came in today. Please report it again from the game tomorrow.', over: true },
+  mail_unsure: { say: 'Something went wrong, and I can’t tell if it arrived. Please report it again from the game.', over: true },
+};
 
 const answer = () => $('form').elements.answer.value;
 
@@ -43,6 +47,7 @@ function open() {
   }
   $('form').reset();
   $('problem').textContent = '';
+  $('send').hidden = false;
   $('reply').textContent = report.reply;
   ready();
   $('thanks').hidden = true;
@@ -56,7 +61,7 @@ async function send(event) {
   $('send').disabled = true;
   $('send').textContent = 'Sending…';
   $('problem').textContent = '';
-  let problem = 'It didn’t go out. Check the internet, then press Send again.';
+  let problem = { say: 'It didn’t go out. Check the internet, then press Send again.' };
   try {
     const response = await fetch(ENDPOINT, {
       method: 'POST',
@@ -72,13 +77,14 @@ async function send(event) {
       $('thanks').querySelector('h1').focus();
       return;
     }
-    const said = await response.json().catch(() => ({}));
-    problem = problemOf(response.status, said.error);
+    const said = await response.json().catch(() => null);
+    problem = (Object.hasOwn(PROBLEMS, said?.error) && PROBLEMS[said.error]) || { say: LATER };
   } catch {
     // No connection, or no answer in time: the words above say what to do.
   }
   ready();
-  $('problem').textContent = problem;
+  $('send').hidden = Boolean(problem.over);
+  $('problem').textContent = problem.say;
 }
 
 $('form').addEventListener('change', ready);
