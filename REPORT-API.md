@@ -57,7 +57,8 @@ A report that passes is answered with 204.
 
 - The mail, plain text, with the answer in its subject and the creature's words in its body alone.
 - A count of the mails of each day, and the `rh` of each report, so that it is taken once.
-  An `rh` is deleted by the first report that comes after its token has run out, at most 25 minutes after `iat`.
+  An `rh` is deleted by itself once its token has run out, 20 minutes after `iat`, which is at most 25 minutes after the report was sent, as the phone's clock may be up to 5 minutes ahead.
+  Cloudflare may run the deletion up to a minute late.
   Such a database can be restored for up to 30 days.
 - The creature's words, the answer and the nonce are never stored, and the Worker's own log lines hold an error code alone.
 
