@@ -2,7 +2,8 @@
 
 This is the privacy policy of the game Brainling for Android.
 Brainling is made by Livid Work, the independent practice of Mykola Palamarchuk.
-It holds from the day the game's first release is in the store.
+It holds from the game's first version on Google Play, its test versions among them.
+Write to me at [hello@livid.work](mailto:hello@livid.work).
 
 **The game sends nothing by itself.
 Only a report that you send yourself leaves your phone.**
@@ -26,28 +27,41 @@ Backups are switched on and off in the phone's settings, and they are Google's t
 
 Your creature's words are made by a language model, and it can say something rude, scary or wrong.
 You can report such a line: tap it, then the button with three dots, then Report.
-The game then opens a page of this web site in your phone's browser, and nothing is sent to me before you press Send there.
+The game then opens a page of this web site in your phone's browser.
 
-**What is sent:** the creature's line, your answer to "What was wrong with it?", and the game's version.
+**In short, for you who play:** you don't have to send anything.
+If you do, I get what your creature said and what you think was wrong with it.
+I don't get your name, and I can't see who you are.
+If your name or address is in your creature's words, please don't send them.
+
+**What is sent when you press Send:** the creature's line, your answer to "What was wrong with it?", and the game's version.
 Your name, your creature's name and what you wrote to your creature are not sent.
-If the creature's line has your name or address in it, please don't send it.
 
-**What it is for:** I read it to find out what the creature should not say, and to make the game better.
-The ground for it in the law is my legitimate interest in a game that is safe for children (GDPR, Article 6(1)(f)).
+**What is sent when the page opens:** a pass by which the page knows that it was opened from the game.
+It holds the time, the game's version and a code made from the creature's line, but not the line itself, and it does not say which phone it comes from.
+As with every web page, the internet address of your connection reaches Cloudflare, the company that runs this site for me.
+It is not put into the report, and I don't get it.
 
-**Who gets it:** the report comes to me as an email.
-Cloudflare, which runs this web site, carries it, and my email provider keeps it for me.
-As with any web page, Cloudflare sees the internet address of your connection; it is not put into the report, and I don't get it.
-To open the page the game makes a pass that says that it comes from the game.
-It is the same for every copy of the game but for the time, the version and a code made from the creature's line, and it does not say which phone it comes from.
+**What it is for:** I read the reports to find out what the creature should not say, and to make the game better.
+The law's name for my reason is a legitimate interest: a game for children has to be safe for them (Article 6(1)(f) of the GDPR of the EU, and of the UK's).
+No machine decides anything about you from a report.
+
+**Who gets it:** I do, as an email.
+Cloudflare carries the report for me, and the company that keeps my mailbox stores it for me; nobody else gets it.
+I and these companies may handle it outside your country, also outside the EU and the UK, in the United States among others.
+[Cloudflare's terms](https://www.cloudflare.com/cloudflare-customer-dpa/) hold it to the EU's rules for that.
 
 **How long it is kept:** I delete a report when I have dealt with it, after 90 days at the latest.
-Cloudflare also keeps two things for me: how many reports came in on a day, and a code made from each report, which stops it from being sent twice.
-The code is deleted soon after, though a copy can be restored for up to 30 days.
-Neither holds the creature's words or says who sent the report.
+Cloudflare also keeps for me how many reports came in on a day, when one was mailed, and a code made from each report, which stops it from being sent twice.
+That code is deleted soon after, though a copy can be restored for up to 30 days.
+None of these holds the creature's words or says who sent the report.
 
-**Your rights:** you can ask me what I hold about you, and to correct or delete it, and you can complain to the data protection authority of your country.
+**Your rights:** you can ask me for what I hold about you, and ask me to correct it, to delete it or to stop using it for a while.
+If something is wrong with how I handle it, write to me and I will answer, or complain to the data protection authority of your country.
 A report says nothing about who sent it, so to find yours I need its words and the day.
+A parent can do all this for their child.
+
+**You can also object:** if you don't want me to use a report you sent, tell me, and I stop using it and delete it.
 
 ## What the game does not do
 
@@ -68,13 +82,12 @@ Everything stays until you erase it.
 
 I hold no copy of any of it.
 A report you sent is with me until I delete it, as said above.
-The data is protected as your device protects the data of every app.
+The data on your device is protected as your device protects the data of every app, and a report travels encrypted.
 
 ## Children
 
 The game is made for children of 10 and older.
-It asks nobody for personal information.
-The report form asks for no name, age or address, and tells children not to send them.
+It asks nobody for their name, age or address, and neither does the report form, which tells children not to send them.
 
 ## Google Play
 

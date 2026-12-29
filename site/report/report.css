@@ -114,6 +114,9 @@ button:focus-visible {
   outline: 3px solid #0b4f8a;
   outline-offset: 2px;
 }
+.small a {
+  color: #0b4f8a;
+}
 .small {
   color: #363a42;
   font-size: 1rem;

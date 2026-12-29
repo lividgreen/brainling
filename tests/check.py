@@ -14,7 +14,7 @@ RESERVED = re.compile(
     r"(index\..*|404\..*|(docs|changelog|plugins)(\..*)?|robots\.txt|llms.*\.txt|sitemap.*"
     r"|favicon\.svg|logo\.svg|og\..*|_.*)"
 )
-FROM_THE_SITE = {"favicon.svg", "logo.svg"}  # what a page here may use of it
+FROM_THE_SITE = {"favicon.svg", "logo.svg", "docs/privacy/"}  # what a page here may use of it
 MAX_BYTES = 25 * 1024 * 1024
 # The site's rules let a page load and call its own host alone, and run no script written into it.
 INLINE = re.compile(r"<script(?![^>]*\ssrc=)|\son[a-z]+\s*=|javascript:", re.I)
