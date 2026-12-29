@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Checks the pages against the convention of www.livid.work: the card's keys, no level-1 heading
-in the card, every relative link and picture in place, and, with a tag as the argument, the tag's
-section in CHANGELOG.md."""
+in the card, every relative link and picture in place, the files of site/ within what the site
+allows, and, with a tag as the argument, the tag's section in CHANGELOG.md."""
 
 import re
 import sys
@@ -9,6 +9,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LINK = re.compile(r"!?\[[^\]]*\]\(([^)\s]+)\)")
+# What the site's generator writes itself, so site/ must not hold it.
+RESERVED = re.compile(
+    r"(index\.html|404\.html|_headers|_redirects|_astro/.*|docs/.*|changelog/.*|robots\.txt|llms.*\.txt"
+    r"|sitemap.*|favicon\.svg|logo\.svg|og\..*)"
+)
+# The site's rules let a page load and call its own host alone, and run no script written into it.
+INLINE = re.compile(r"<script(?![^>]*\ssrc=)|\son[a-z]+\s*=|javascript:", re.I)
+OTHER_HOST = re.compile(r"""(?:https?:)?//[a-z0-9-]+\.[a-z0-9.-]+""", re.I)
 faults = []
 
 
@@ -38,10 +46,29 @@ def check_card(card: Path) -> None:
         faults.append("the card has a level-1 heading")
 
 
-pages = [ROOT / "README.md", ROOT / "CHANGELOG.md", *sorted((ROOT / "docs").glob("*.md"))]
+def check_site(site: Path) -> None:
+    for file in sorted(p for p in site.rglob("*") if p.is_file()):
+        name = file.relative_to(site).as_posix()
+        if RESERVED.fullmatch(name):
+            faults.append(f"site/{name}: the site's generator writes this file")
+        if file.suffix not in (".html", ".css", ".js", ".svg"):
+            continue
+        text = file.read_text(encoding="utf-8")
+        if file.suffix in (".html", ".svg") and INLINE.search(text):
+            faults.append(f"site/{name}: a script or an event handler written into the page")
+        for host in OTHER_HOST.findall(text):
+            faults.append(f"site/{name}: an address of another host: {host}")
+        if file.suffix == ".html":
+            for target in re.findall(r"""(?:href|src)="(/[^"#?]*)""", text):
+                if not (site / target[1:]).exists() and not RESERVED.fullmatch(target[1:]):
+                    faults.append(f"site/{name}: no such file: {target}")
+
+
+pages = [ROOT / "README.md", ROOT / "CHANGELOG.md", ROOT / "REPORT-API.md", *sorted((ROOT / "docs").glob("*.md"))]
 for page in pages:
     check_links(page)
 check_card(ROOT / "docs/project-card.md")
+check_site(ROOT / "site")
 if len(sys.argv) > 1:
     heading = rf"^## {re.escape(sys.argv[1])} — \d{{4}}-\d\d-\d\d$"
     if not re.search(heading, (ROOT / "CHANGELOG.md").read_text(encoding="utf-8"), re.M):

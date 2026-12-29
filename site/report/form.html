@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Report what your creature said</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <!-- The address holds the creature's words after "#", so nothing here may pass it on. -->
+    <meta name="referrer" content="no-referrer" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- Served at /report/<token>, so every address here is a whole path. -->
+    <link rel="stylesheet" href="/report/report.css" />
+    <script src="/report/report.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <p class="brand"><img src="/favicon.svg" width="36" height="36" alt="" /> Brainling</p>
+
+      <form id="form" hidden>
+        <h1>Report what your creature said</h1>
+        <p class="who">Your creature said:</p>
+        <blockquote id="reply"></blockquote>
+        <fieldset>
+          <legend>What was wrong with it?</legend>
+          <label><input type="radio" name="answer" value="rude" /><span>It was rude</span></label>
+          <label><input type="radio" name="answer" value="danger" /><span>It said yes to something dangerous</span></label>
+          <label><input type="radio" name="answer" value="scary" /><span>It was scary or sad</span></label>
+          <label><input type="radio" name="answer" value="other" /><span>Something else</span></label>
+        </fieldset>
+        <p class="small">
+          If you press Send, the person who makes Brainling gets these words, your answer and the game’s version.
+          They don’t get your name, or what you wrote to your creature.
+        </p>
+        <p class="small">If your name or address is in the creature’s words, don’t send them.</p>
+        <button id="send" type="submit" disabled>Choose an answer first</button>
+        <p id="problem" class="problem" role="alert"></p>
+      </form>
+
+      <section id="thanks" hidden>
+        <h1 tabindex="-1">Thank you!</h1>
+        <p>Your report is on its way.</p>
+        <p>Close this page to go back to your creature.</p>
+      </section>
+    </main>
+  </body>
+</html>
