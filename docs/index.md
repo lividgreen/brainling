@@ -41,5 +41,5 @@ When it goes wrong, you see what it tried, think of better advice, and send it a
 The game is finished as a demo and is being prepared for Google Play.
 It needs an Android phone with 6 GB of memory or more.
 
-Questions are welcome at [hello@livid.work](mailto:hello@livid.work).
+Questions are welcome at [brainling@livid.work](mailto:brainling@livid.work).
 What the game is built with is on the [credits](credits.md) page.

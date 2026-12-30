@@ -3,7 +3,7 @@
 This is the privacy policy of the game Brainling for Android.
 Brainling is made by Livid Work, the independent practice of Mykola Palamarchuk.
 It holds from the game's first version on Google Play, its test versions among them.
-Write to me at [hello@livid.work](mailto:hello@livid.work).
+Write to me at [brainling@livid.work](mailto:brainling@livid.work).
 
 **The game sends nothing by itself.
 Only a report that you send yourself leaves your phone.**
@@ -106,4 +106,4 @@ How the other pages count visits is on the [privacy page of www.livid.work](http
 ## Changes and questions
 
 If the game changes in what it keeps or sends, this page changes with it, and the [changelog](../CHANGELOG.md) says so.
-Write to [hello@livid.work](mailto:hello@livid.work) with any question about this policy.
+Write to [brainling@livid.work](mailto:brainling@livid.work) with any question about this policy.

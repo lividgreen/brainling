@@ -6,6 +6,7 @@
 
 - The report form asks a player not to send words that say anything about them, and not a name or an address alone.
 - The privacy policy says who is responsible for the protection of data.
+- The game has a mail address of its own, brainling@livid.work.
 
 ## v0.0.3 — 2026-12-30
 

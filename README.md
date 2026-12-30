@@ -7,7 +7,7 @@ It also holds the [form](site/report/form.html) by which a player reports a line
 The files under `site/` are copied over the site's root as they are.
 The game's code is not here.
 
-Found a bug, or have a question? Write to [hello@livid.work](mailto:hello@livid.work) or open an issue.
+Found a bug, or have a question? Write to [brainling@livid.work](mailto:brainling@livid.work) or open an issue.
 
 ## Publishing a change
 
