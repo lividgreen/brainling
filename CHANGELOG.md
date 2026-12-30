@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## v0.0.3 — 2026-12-30
+
 - A form by which a player of the game can report a line of their creature's to its maker.
 - The privacy policy says what a report holds, who gets it and how long it is kept.
 

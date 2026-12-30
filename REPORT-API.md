@@ -1,7 +1,7 @@
 # The report form and its endpoint
 
 A player of the game can send a line their creature said to its maker.
-The form is in `site/report/`; the endpoint is a Worker that is not live yet.
+The form is in `site/report/`; the endpoint is the Worker `brainling-report`, live since 2026-12-30.
 This file is the contract between the game, the form and the Worker. It is not a page of the site.
 
 ## The address the game opens
