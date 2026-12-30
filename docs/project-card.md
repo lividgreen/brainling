@@ -1,6 +1,6 @@
 ---
 title: Brainling
-summary: "A phone game about a creature that makes up its own mind: a small language model on the device is its brain. You talk to it, give it advice and send it on adventures. It works offline and collects no data."
+summary: "A phone game about a creature that makes up its own mind: a small language model on the device is its brain. You talk to it, give it advice and send it on adventures. It works offline and sends nothing by itself."
 tags: [game, android, godot, on-device-ai, small-language-models]
 status: active
 ---
@@ -21,7 +21,7 @@ At home it answers in plain chat.
 What it lives through goes into its memory and comes with it into the next adventure.
 
 Everything runs on the phone with llama.cpp, inside a game made with Godot.
-There is no server, no account and no internet access, so there is nothing to collect: the [privacy policy](privacy.md) fits on one page.
+There is no account and nothing is sent by itself. Only a report that a player sends about something the creature said leaves the phone, and the [privacy policy](privacy.md) says what is in it.
 
 ## Where it stands
 
