@@ -3,7 +3,7 @@
 This is the privacy policy of the game Brainling for Android.
 Brainling is made by Livid Work, the independent practice of Mykola Palamarchuk.
 It holds from the game's first version on Google Play, its test versions among them.
-Write to me at [hello@livid.work](mailto:hello@livid.work).
+Write to me at [brainling@livid.work](mailto:brainling@livid.work).
 
 **The game sends nothing by itself.
 Only a report that you send yourself leaves your phone.**
@@ -32,7 +32,7 @@ The game then opens a page of this web site in your phone's browser.
 **In short, for you who play:** you don't have to send anything.
 If you do, I get what your creature said and what you think was wrong with it.
 I don't get your name, and I can't see who you are.
-If your name or address is in your creature's words, please don't send them.
+If your creature's words say your name, your address or anything else about you, please don't send them.
 
 **What is sent when you press Send:** the creature's line, your answer to "What was wrong with it?", and the game's version.
 Your name, your creature's name and what you wrote to your creature are not sent.
@@ -44,6 +44,7 @@ It is not put into the report, and I don't get it.
 
 **What it is for:** I read the reports to find out what the creature should not say, and to make the game better.
 The law's name for my reason is a legitimate interest: a game for children has to be safe for them (Article 6(1)(f) of the GDPR of the EU, and of the UK's).
+Where the law of another country knows such a reason, as Singapore's does, it is my reason there too.
 No machine decides anything about you from a report.
 
 **Who gets it:** I do, as an email.
@@ -55,6 +56,8 @@ I and these companies may handle it outside your country, also outside the EU an
 Cloudflare also keeps for me how many reports came in on a day, when one was mailed, and a code made from each report, which stops it from being sent twice.
 That code is deleted soon after, though a copy can be restored for up to 30 days.
 None of these holds the creature's words or says who sent the report.
+
+**Who is responsible:** I am the person responsible for the protection of your data, in every country; my name and address to write to stand at the head of this page.
 
 **Your rights:** you can ask me for what I hold about you, and ask me to correct it, to delete it or to stop using it for a while.
 If something is wrong with how I handle it, write to me and I will answer, or complain to the data protection authority of your country.
@@ -103,4 +106,4 @@ How the other pages count visits is on the [privacy page of www.livid.work](http
 ## Changes and questions
 
 If the game changes in what it keeps or sends, this page changes with it, and the [changelog](../CHANGELOG.md) says so.
-Write to [hello@livid.work](mailto:hello@livid.work) with any question about this policy.
+Write to [brainling@livid.work](mailto:brainling@livid.work) with any question about this policy.
