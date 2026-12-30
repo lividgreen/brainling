@@ -3,6 +3,8 @@
 Brainling is a phone game about a creature that makes up its own mind: a small language model on the device is its brain.
 
 This repository holds the pages of the game's site, [brainling.livid.work](https://brainling.livid.work/): the [page about the game](docs/index.md), the [privacy policy](docs/privacy.md), the [credits](docs/credits.md) and the [changelog](CHANGELOG.md).
+It also holds the [form](site/report/form.html) by which a player reports a line of their creature's, and [what it sends and to where](REPORT-API.md).
+The files under `site/` are copied over the site's root as they are.
 The game's code is not here.
 
 Found a bug, or have a question? Write to [hello@livid.work](mailto:hello@livid.work) or open an issue.

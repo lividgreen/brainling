@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Checks the pages against the convention of www.livid.work: the card's keys, no level-1 heading
-in the card, every relative link and picture in place, and, with a tag as the argument, the tag's
-section in CHANGELOG.md."""
+in the card, every relative link and picture in place, the files of site/ within what the site
+allows, and, with a tag as the argument, the tag's section in CHANGELOG.md."""
 
 import re
 import sys
@@ -9,6 +9,16 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LINK = re.compile(r"!?\[[^\]]*\]\(([^)\s]+)\)")
+# What the site's generator writes at the root itself, so site/ must not hold it.
+RESERVED = re.compile(
+    r"(index\..*|404\..*|(docs|changelog|plugins)(\..*)?|robots\.txt|llms.*\.txt|sitemap.*"
+    r"|favicon\.svg|logo\.svg|og\..*|_.*)"
+)
+FROM_THE_SITE = {"favicon.svg", "logo.svg", "docs/privacy/"}  # what a page here may use of it
+MAX_BYTES = 25 * 1024 * 1024
+# The site's rules let a page load and call its own host alone, and run no script written into it.
+INLINE = re.compile(r"<script(?![^>]*\ssrc=)|\son[a-z]+\s*=|javascript:", re.I)
+OTHER_HOST = re.compile(r"""(?:https?:)?//[a-z0-9-]+\.[a-z0-9.-]+""", re.I)
 faults = []
 
 
@@ -38,10 +48,39 @@ def check_card(card: Path) -> None:
         faults.append("the card has a level-1 heading")
 
 
-pages = [ROOT / "README.md", ROOT / "CHANGELOG.md", *sorted((ROOT / "docs").glob("*.md"))]
+def check_site(site: Path) -> None:
+    for file in sorted(site.rglob("*")):
+        parts = file.relative_to(site).parts
+        name = "/".join(parts)
+        if len(parts) == 1 and RESERVED.fullmatch(name):
+            faults.append(f"site/{name}: the site's generator writes this name")
+        if parts[-1].startswith(".") and parts[-1] != ".well-known":
+            faults.append(f"site/{name}: a hidden file")
+        if file.is_symlink():
+            faults.append(f"site/{name}: a symbolic link")
+            continue
+        if not file.is_file():
+            continue
+        if file.stat().st_size > MAX_BYTES:
+            faults.append(f"site/{name}: larger than 25 MiB")
+        if file.suffix not in (".html", ".css", ".js", ".svg"):
+            continue
+        text = file.read_text(encoding="utf-8")
+        if file.suffix in (".html", ".svg") and INLINE.search(text):
+            faults.append(f"site/{name}: a script or an event handler written into the page")
+        for host in OTHER_HOST.findall(text):
+            faults.append(f"site/{name}: an address of another host: {host}")
+        if file.suffix == ".html":
+            for target in re.findall(r"""(?:href|src)="/([^"#?]*)""", text):
+                if not (site / target).exists() and target not in FROM_THE_SITE:
+                    faults.append(f"site/{name}: no such file: /{target}")
+
+
+pages = [ROOT / "README.md", ROOT / "CHANGELOG.md", ROOT / "REPORT-API.md", *sorted((ROOT / "docs").glob("*.md"))]
 for page in pages:
     check_links(page)
 check_card(ROOT / "docs/project-card.md")
+check_site(ROOT / "site")
 if len(sys.argv) > 1:
     heading = rf"^## {re.escape(sys.argv[1])} — \d{{4}}-\d\d-\d\d$"
     if not re.search(heading, (ROOT / "CHANGELOG.md").read_text(encoding="utf-8"), re.M):

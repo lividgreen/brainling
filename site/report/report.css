@@ -1,0 +1,146 @@
+/* The look of the game's own board, since the page opens in a sheet over the game. */
+@font-face {
+  font-family: 'Open Sans';
+  src: url('open-sans-600.woff2') format('woff2');
+  font-weight: 600 700;
+  font-display: swap;
+}
+* {
+  box-sizing: border-box;
+}
+[hidden] {
+  display: none !important;
+}
+body {
+  margin: 0;
+  background: #f7f9fc;
+  color: #1b1a1a;
+  font: 600 1.125rem/1.45 'Open Sans', system-ui, sans-serif;
+}
+main {
+  max-width: 30rem;
+  margin: 0 auto;
+  padding: 1rem 1rem 1.5rem;
+}
+h1 {
+  margin: 0 0 0.875rem;
+  font-size: 1.5625rem;
+  line-height: 1.2;
+}
+h1:focus {
+  outline: none;
+}
+p {
+  margin: 0 0 0.75rem;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+.who {
+  margin: 0;
+  color: #5a3a9c;
+  font-size: 1rem;
+}
+blockquote {
+  position: relative;
+  margin: 0.25rem 0 1rem 0.75rem;
+  padding: 0.625rem 0.875rem;
+  background: #ece2ff;
+  border: 3px solid #1b1a1a;
+  overflow-wrap: anywhere;
+}
+/* The bubble's tail: a dark corner with a light one laid over it. */
+blockquote::before,
+blockquote::after {
+  content: '';
+  position: absolute;
+}
+blockquote::before {
+  left: -17px;
+  bottom: -3px;
+  width: 17px;
+  height: 20px;
+  background: linear-gradient(to bottom right, transparent 50%, #1b1a1a 51%);
+}
+blockquote::after {
+  left: -8px;
+  bottom: 0;
+  width: 11px;
+  height: 12px;
+  background: linear-gradient(to bottom right, transparent 50%, #ece2ff 51%);
+}
+fieldset {
+  margin: 0 0 0.875rem;
+  padding: 0;
+  border: 0;
+}
+legend {
+  margin-bottom: 0.5rem;
+  padding: 0;
+}
+label {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 3.25rem;
+  margin-bottom: 0.5rem;
+  padding: 0.5rem 0.875rem;
+  background: #fff;
+  border: 3px solid #1b1a1a;
+  cursor: pointer;
+}
+label:has(:checked) {
+  background: #fff2a0;
+}
+input {
+  appearance: none;
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  margin: 0;
+  background: #fff;
+  border: 2.6px solid #1b1a1a;
+}
+input:checked::before {
+  content: '✓';
+  line-height: 1;
+}
+label:has(:focus-visible),
+button:focus-visible {
+  outline: 3px solid #0b4f8a;
+  outline-offset: 2px;
+}
+.small a {
+  color: #0b4f8a;
+}
+.small {
+  color: #363a42;
+  font-size: 1rem;
+}
+button {
+  width: 100%;
+  min-height: 3.625rem;
+  background: #ff9b5e;
+  color: inherit;
+  border: 3.6px solid #1b1a1a;
+  border-radius: 0;
+  box-shadow: 3px 4px 0 #0005;
+  font: inherit;
+  font-size: 1.3125rem;
+  cursor: pointer;
+}
+button:disabled {
+  background: #e3e6ea;
+  color: #5b6068;
+  border-color: #5b6068;
+  box-shadow: none;
+  cursor: default;
+}
+.problem {
+  margin: 0.75rem 0 0;
+  color: #8f1717;
+}
