@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Checks the pages against the convention of www.livid.work: the card's keys, no level-1 heading
 in the card, every relative link and picture in place, the files of site/ within what the site
-allows, and, with a tag as the argument, the tag's section in CHANGELOG.md."""
+allows, the translations in step with the English pages, the store page's texts within Google's
+limits, and, with a tag as the argument, the tag's section in CHANGELOG.md."""
 
 import re
 import sys
@@ -19,6 +20,7 @@ MAX_BYTES = 25 * 1024 * 1024
 # The site's rules let a page load and call its own host alone, and run no script written into it.
 INLINE = re.compile(r"<script(?![^>]*\ssrc=)|\son[a-z]+\s*=|javascript:", re.I)
 OTHER_HOST = re.compile(r"""(?:https?:)?//[a-z0-9-]+\.[a-z0-9.-]+""", re.I)
+STORE_LIMITS = {"Short text": 80, "Full text": 4000}  # characters, by Google's page 9859152
 faults = []
 
 
@@ -76,11 +78,55 @@ def check_site(site: Path) -> None:
                     faults.append(f"site/{name}: no such file: /{target}")
 
 
-pages = [ROOT / "README.md", ROOT / "CHANGELOG.md", ROOT / "REPORT-API.md", *sorted((ROOT / "docs").glob("*.md"))]
+def shape(text: str) -> dict[str, int]:
+    """What a translation has as many of as the English page."""
+    return {
+        "headings": len(re.findall(r"^#+ ", text, re.M)),
+        "list items": len(re.findall(r"^- ", text, re.M)),
+        "bold runs": text.count("**") // 2,
+    }
+
+
+def check_translation(page: Path) -> None:
+    name = page.relative_to(ROOT)
+    english = ROOT / "docs" / page.name
+    if not english.exists():
+        faults.append(f"{name}: there is no docs/{page.name} that it translates")
+        return
+    text = page.read_text(encoding="utf-8")
+    here, there = shape(text), shape(english.read_text(encoding="utf-8"))
+    for what, count in there.items():
+        if here[what] != count:
+            faults.append(f"{name}: {here[what]} {what}, and the English page has {count}")
+    if page.name != "index.md" and f"](../{page.name})" not in text:
+        faults.append(f"{name}: no link to the English page")
+
+
+def check_store(file: Path) -> None:
+    text = file.read_text(encoding="utf-8")
+    for part, limit in STORE_LIMITS.items():
+        match = re.search(rf"^## {part}\n\n```text\n(.*?)\n```$", text, re.M | re.S)
+        if not match:
+            faults.append(f"store/{file.name}: no {part}")
+        elif len(match[1]) > limit:
+            faults.append(f"store/{file.name}: the {part} has {len(match[1])} characters, more than {limit}")
+    policy = "docs/privacy/" if file.stem == "en" else f"docs/{file.stem}/privacy/"
+    if f"https://brainling.livid.work/{policy}" not in text:
+        faults.append(f"store/{file.name}: no address of its privacy policy")
+    if file.stem != "en" and not (ROOT / "docs" / file.stem / "privacy.md").exists():
+        faults.append(f"store/{file.name}: there is no docs/{file.stem}/privacy.md")
+
+
+translations = sorted((ROOT / "docs").glob("[a-z][a-z]/*.md"))
+pages = [ROOT / "README.md", ROOT / "CHANGELOG.md", ROOT / "REPORT-API.md", *sorted((ROOT / "docs").glob("*.md")), *translations]
 for page in pages:
     check_links(page)
 check_card(ROOT / "docs/project-card.md")
 check_site(ROOT / "site")
+for page in translations:
+    check_translation(page)
+for file in sorted((ROOT / "store").glob("[a-z][a-z].md")):
+    check_store(file)
 if len(sys.argv) > 1:
     heading = rf"^## {re.escape(sys.argv[1])} — \d{{4}}-\d\d-\d\d$"
     if not re.search(heading, (ROOT / "CHANGELOG.md").read_text(encoding="utf-8"), re.M):

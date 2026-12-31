@@ -21,7 +21,7 @@ At home it answers in plain chat.
 What it lives through goes into its memory and comes with it into the next adventure.
 
 Everything runs on the phone with llama.cpp, inside a game made with Godot.
-There is no account and nothing is sent by itself. Only a report that a player sends about something the creature said leaves the phone, and the [privacy policy](privacy.md) says what is in it.
+There is no account and nothing is sent by itself. What the creature says reaches its maker only when a player reports it, and the [privacy policy](privacy.md) says what is sent.
 
 ## Where it stands
 
