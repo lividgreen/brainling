@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## v0.0.5 — 2026-12-31
+
+- The picture of an adventure shows the game as it looks now, with its story told on paper.
+
 ## v0.0.4 — 2026-12-31
 
 - The report form asks a player not to send words that say anything about them, and not a name or an address alone.
