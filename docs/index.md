@@ -31,7 +31,7 @@ When it goes wrong, you see what it tried, think of better advice, and send it a
 
 ## For parents
 
-- **It works offline.** The game sends nothing by itself. Only a report that a player sends about something the creature said leaves the phone, and the [privacy policy](privacy.md) says what is in it.
+- **It works offline.** The game sends nothing by itself. What the creature says reaches its maker only when a player reports it, and the [privacy policy](privacy.md) says what is sent.
 - **No ads, no purchases, no accounts.**
 - **The creature is an AI.** Its words are made by a language model on the phone, and they can be wrong or odd.
 - **Made for children of 10 and older**, and for grown-ups who like to watch a small mind at work.

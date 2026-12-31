@@ -6,7 +6,7 @@ It holds from the game's first version on Google Play, its test versions among t
 Write to me at [brainling@livid.work](mailto:brainling@livid.work).
 
 **The game sends nothing by itself.
-Only a report that you send yourself leaves your phone.**
+What your creature says reaches me only when you report it.**
 
 ## What the game keeps, and where
 
@@ -61,7 +61,7 @@ None of these holds the creature's words or says who sent the report.
 
 **Your rights:** you can ask me for what I hold about you, and ask me to correct it, to delete it or to stop using it for a while.
 If something is wrong with how I handle it, write to me and I will answer, or complain to the data protection authority of your country.
-A report says nothing about who sent it, so to find yours I need its words and the day.
+A report says nothing about who sent it, so to find yours I need its words and the day you sent it.
 A parent can do all this for their child.
 
 **You can also object:** if you don't want me to use a report you sent, tell me, and I stop using it and delete it.
