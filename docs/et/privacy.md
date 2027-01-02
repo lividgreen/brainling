@@ -60,6 +60,7 @@ Mina ja need ettevõtted võime seda töödelda väljaspool sinu riiki, ka välj
 Cloudflare hoiab minu jaoks alles ka selle, mitu teadet mingil päeval tuli ja millal mõni neist meiliga edasi saadeti, ning iga teate põhjal arvutatud koodi, mis ei lase sama teadet kaks korda saata.
 See kood kustutatakse üsna varsti, kuid selle koopiat saab taastada veel kuni 30 päeva.
 Üheski neist ei ole olendi sõnu ega teavet selle kohta, kes teate saatis.
+Kustutatud teade võib minu postkasti haldava ettevõtte serveritesse ja varukoopiatesse alles jääda veel kuni 6 kuuks.
 
 **Kes vastutab:** sinu andmete kaitse eest vastutan mina, igas riigis; minu nimi ja aadress, kuhu kirjutada, on selle lehe alguses.
 

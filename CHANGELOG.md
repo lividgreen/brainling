@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## v0.0.7 — 2027-01-02
+
+- The privacy policy says, in every language, that a deleted report can stay in the backups of the company that keeps the mailbox for up to 6 months more.
+
 ## v0.0.6 — 2026-12-31
 
 - The privacy policy can be read in Bulgarian, Catalan, Croatian, Czech, Dutch, Estonian, French, German, Greek, Lithuanian, Polish, Portuguese, Romanian, Slovak, Slovenian, Spanish and Ukrainian, and the page about the game in French.

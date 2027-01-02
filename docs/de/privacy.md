@@ -60,6 +60,7 @@ Die [Bedingungen von Cloudflare](https://www.cloudflare.com/cloudflare-customer-
 Cloudflare speichert für mich außerdem, wie viele Meldungen an einem Tag eingegangen sind, wann eine per E-Mail weitergeschickt wurde, und zu jeder Meldung einen daraus berechneten Code, der verhindert, dass sie zweimal verschickt wird.
 Dieser Code wird bald danach gelöscht, eine Kopie lässt sich aber noch bis zu 30 Tage lang wiederherstellen.
 Nichts davon enthält die Worte der Kreatur oder verrät, wer die Meldung geschickt hat.
+Eine gelöschte Meldung kann auf den Servern und in den Sicherungskopien des Unternehmens, das mein Postfach führt, noch bis zu 6 Monate lang erhalten bleiben.
 
 **Wer verantwortlich ist:** Für den Schutz deiner Daten bin ich verantwortlich, in jedem Land; mein Name und die Adresse, an die du schreiben kannst, stehen oben auf dieser Seite.
 

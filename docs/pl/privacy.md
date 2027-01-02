@@ -60,6 +60,7 @@ Ja i te firmy możemy się nim zajmować poza twoim krajem, także poza UE i Wie
 Cloudflare przechowuje też dla mnie liczbę zgłoszeń z danego dnia, czas wysłania zgłoszenia e-mailem i kod utworzony z każdego zgłoszenia, dzięki któremu nie da się go wysłać dwa razy.
 Ten kod jest usuwany po krótkim czasie, ale jego kopię można przywrócić jeszcze przez maksymalnie 30 dni.
 Nic z tego nie zawiera słów stworka ani nie mówi, od kogo jest zgłoszenie.
+Usunięte zgłoszenie może pozostać na serwerach i w kopiach zapasowych firmy, która prowadzi moją skrzynkę pocztową, jeszcze przez maksymalnie 6 miesięcy.
 
 **Kto odpowiada za twoje dane:** osobą odpowiedzialną za ochronę twoich danych jestem ja, w każdym kraju; moje imię i nazwisko oraz adres, na który możesz pisać, są na początku tej strony.
 

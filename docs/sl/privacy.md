@@ -60,6 +60,7 @@ Po [pogojih podjetja Cloudflare](https://www.cloudflare.com/cloudflare-customer-
 Cloudflare zame hrani tudi podatke o tem, koliko prijav je prišlo na posamezen dan in kdaj je bila katera poslana po e-pošti, ter kodo, narejeno iz vsake prijave, ki prepreči, da bi se ista prijava poslala dvakrat.
 Ta koda se kmalu izbriše, vendar je njeno kopijo mogoče obnoviti še do 30 dni.
 Nič od tega ne vsebuje besed bitja in ne pove, kdo je prijavo poslal.
+Izbrisana prijava lahko na strežnikih in v varnostnih kopijah podjetja, ki vodi moj poštni predal, ostane še do 6 mesecev.
 
 **Kdo je odgovoren:** oseba, odgovorna za varstvo tvojih podatkov, sem jaz, in to v vsaki državi; moje ime in naslov, na katerega mi lahko pišeš, sta na vrhu te strani.
 

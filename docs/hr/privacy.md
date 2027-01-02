@@ -60,6 +60,7 @@ Prema [uvjetima tvrtke Cloudflare](https://www.cloudflare.com/cloudflare-custome
 Cloudflare za mene čuva i podatke o tome koliko je prijava stiglo pojedinog dana i kad je koja poslana e-poštom, te kod napravljen od svake prijave, koji sprečava da se ista prijava pošalje dvaput.
 Taj se kod ubrzo briše, ali se njegova kopija može vratiti još do 30 dana.
 Ništa od toga ne sadržava riječi stvorenja niti govori tko je poslao prijavu.
+Izbrisana prijava može ostati na poslužiteljima i u sigurnosnim kopijama tvrtke koja vodi moj poštanski sandučić još do 6 mjeseci.
 
 **Tko je odgovoran:** ja sam osoba odgovorna za zaštitu tvojih podataka, u svakoj zemlji; moje ime i adresa na koju mi možeš pisati nalaze se na vrhu ove stranice.
 

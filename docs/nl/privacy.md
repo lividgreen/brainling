@@ -60,6 +60,7 @@ De [voorwaarden van Cloudflare](https://www.cloudflare.com/cloudflare-customer-d
 Cloudflare bewaart voor mij ook hoeveel meldingen er op een dag binnenkwamen, wanneer er een werd doorgemaild, en een code die uit elke melding is berekend en die voorkomt dat dezelfde melding twee keer wordt verstuurd.
 Die code wordt kort daarna gewist, al kan een kopie nog maximaal 30 dagen worden teruggehaald.
 Niets hiervan bevat de woorden van het wezentje of zegt wie de melding verstuurde.
+Een gewiste melding kan nog maximaal 6 maanden op de servers en in de back-ups blijven staan van het bedrijf dat mijn mailbox beheert.
 
 **Wie verantwoordelijk is:** ik ben verantwoordelijk voor de bescherming van je gegevens, in elk land; mijn naam en het adres waarop je me kunt schrijven, staan bovenaan deze pagina.
 

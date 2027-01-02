@@ -60,6 +60,7 @@ Aquestes empreses i jo podem tractar-lo fora del teu país, també fora de la UE
 Cloudflare també guarda per a mi quants avisos han arribat en un dia, quan s'ha enviat un avís per correu i un codi creat a partir de cada avís, que evita que s'enviï dues vegades.
 Aquest codi s'esborra poc després, tot i que se'n pot recuperar una còpia durant un màxim de 30 dies.
 Res d'això no conté les paraules de la criatura ni diu qui ha enviat l'avís.
+Un avís esborrat pot quedar als servidors i a les còpies de seguretat de l'empresa que manté la meva bústia de correu fins a 6 mesos més.
 
 **Qui n'és responsable:** soc la persona responsable de la protecció de les teves dades, a tots els països; el meu nom i l'adreça per escriure'm són al començament d'aquesta pàgina.
 

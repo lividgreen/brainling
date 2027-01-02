@@ -60,6 +60,7 @@ Já i tyto firmy ho můžeme zpracovávat i v jiných zemích, než je ta tvoje,
 Cloudflare pro mě také uchovává, kolik hlášení za den přišlo, kdy bylo které odesláno e-mailem, a kód vytvořený z každého hlášení, který brání tomu, aby se odeslalo dvakrát.
 Tento kód se po krátké době smaže, jeho kopii však lze obnovit ještě až 30 dní.
 Nic z toho neobsahuje slova tvora ani neříká, od koho hlášení přišlo.
+Smazané hlášení může zůstat na serverech a v zálohách firmy, u které mám e-mailovou schránku, ještě až 6 měsíců.
 
 **Kdo odpovídá za tvoje údaje:** osobou odpovědnou za ochranu tvých údajů jsem já, a to ve všech zemích; moje jméno a adresa, na kterou můžeš psát, jsou na začátku této stránky.
 

@@ -60,6 +60,7 @@ Ces entreprises et moi, nous pouvons le traiter hors de ton pays, y compris hors
 Cloudflare garde aussi pour moi le nombre de signalements arrivés dans une journée, le moment où un signalement a été transmis par courriel et un code calculé à partir de chaque signalement, qui empêche de l'envoyer deux fois.
 Ce code est effacé peu après, mais une copie peut en être restaurée pendant 30 jours au plus.
 Rien de tout cela ne contient les mots de la créature ni ne dit qui a envoyé le signalement.
+Un signalement effacé peut rester sur les serveurs et dans les sauvegardes de l'entreprise qui héberge ma boîte courriel pendant encore 6 mois au plus.
 
 **Qui est responsable :** je suis la personne responsable de la protection de tes données personnelles (la « personne responsable de la protection des renseignements personnels »), dans tous les pays ; mon nom et l'adresse où m'écrire sont en haut de cette page.
 
