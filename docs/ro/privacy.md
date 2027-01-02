@@ -60,6 +60,7 @@ Eu și aceste companii îl putem prelucra în afara țării tale, chiar și în 
 Cloudflare mai păstrează pentru mine numărul rapoartelor venite într-o zi, momentul în care un raport a fost trimis prin e-mail și un cod făcut din fiecare raport, care împiedică trimiterea lui de două ori.
 Codul acesta este șters la scurt timp după aceea, deși o copie poate fi recuperată timp de cel mult 30 de zile.
 Nimic din toate acestea nu conține cuvintele creaturii și nu spune cine a trimis raportul.
+Un raport șters poate rămâne pe serverele și în copiile de siguranță ale companiei care îmi găzduiește căsuța de e-mail încă cel mult 6 luni.
 
 **Cine poartă răspunderea:** eu sunt persoana responsabilă de protecția datelor tale, în toate țările; numele meu și adresa la care îmi poți scrie se află la începutul acestei pagini.
 

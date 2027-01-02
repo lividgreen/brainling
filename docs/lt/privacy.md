@@ -60,6 +60,7 @@ Aš ir šios įmonės galime jį tvarkyti už tavo šalies ribų, taip pat už E
 Cloudflare man taip pat saugo, kiek pranešimų atėjo kurią dieną, kada pranešimas buvo išsiųstas el. paštu, ir iš kiekvieno pranešimo sudarytą kodą, kuris neleidžia jo išsiųsti du kartus.
 Tas kodas netrukus ištrinamas, tačiau jo kopiją galima atkurti dar iki 30 dienų.
 Nė viename iš šių įrašų nėra padarėlio žodžių ir nepasakyta, kas išsiuntė pranešimą.
+Ištrintas pranešimas įmonės, kuri tvarko mano pašto dėžutę, serveriuose ir atsarginėse kopijose gali išlikti dar iki 6 mėnesių.
 
 **Kas atsako:** už tavo duomenų apsaugą kiekvienoje šalyje atsakau aš; mano vardas, pavardė ir adresas, kuriuo gali rašyti, yra šio puslapio pradžioje.
 

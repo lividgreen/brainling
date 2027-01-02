@@ -56,6 +56,7 @@ I and these companies may handle it outside your country, also outside the EU an
 Cloudflare also keeps for me how many reports came in on a day, when one was mailed, and a code made from each report, which stops it from being sent twice.
 That code is deleted soon after, though a copy can be restored for up to 30 days.
 None of these holds the creature's words or says who sent the report.
+A deleted report can stay on the servers and in the backups of the company that keeps my mailbox for up to 6 months more.
 
 **Who is responsible:** I am the person responsible for the protection of your data, in every country; my name and address to write to stand at the head of this page.
 

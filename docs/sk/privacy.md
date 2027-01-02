@@ -60,6 +60,7 @@ Ja aj tieto firmy ho môžeme spracúvať aj v iných krajinách, než je tá tv
 Cloudflare pre mňa uchováva aj to, koľko hlásení za deň prišlo, kedy bolo ktoré odoslané e-mailom, a kód vytvorený z každého hlásenia, ktorý bráni tomu, aby sa odoslalo dvakrát.
 Tento kód sa po krátkom čase vymaže, jeho kópiu však možno obnoviť ešte až 30 dní.
 Nič z toho neobsahuje slová tvora ani nehovorí, od koho hlásenie prišlo.
+Vymazané hlásenie môže zostať na serveroch a v zálohách firmy, v ktorej mám e-mailovú schránku, ešte až 6 mesiacov.
 
 **Kto zodpovedá za tvoje údaje:** osobou zodpovednou za ochranu tvojich údajov som ja, a to vo všetkých krajinách; moje meno a adresa, na ktorú môžeš písať, sú na začiatku tejto stránky.
 

@@ -60,6 +60,7 @@ Estas empresas e eu podemos tratá-lo fora do teu país, também fora da UE e do
 A Cloudflare também guarda para mim quantos avisos chegaram num dia, quando é que um aviso foi enviado por e-mail e um código criado a partir de cada aviso, que impede que ele seja enviado duas vezes.
 Esse código é apagado pouco depois, embora uma cópia possa ser recuperada durante um máximo de 30 dias.
 Nada disto contém as palavras da criatura nem diz quem enviou o aviso.
+Um aviso apagado pode ficar nos servidores e nas cópias de segurança da empresa que mantém a minha caixa de correio durante mais 6 meses, no máximo.
 
 **Quem é responsável:** sou a pessoa responsável pela proteção dos teus dados, em todos os países; o meu nome e o endereço para me escreveres estão no início desta página.
 

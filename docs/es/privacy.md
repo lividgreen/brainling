@@ -60,6 +60,7 @@ Estas empresas y yo podemos tratarlo fuera de tu país, también fuera de la UE 
 Cloudflare también guarda para mí cuántos avisos llegaron en un día, cuándo se envió un aviso por correo y un código creado a partir de cada aviso, que evita que se envíe dos veces.
 Ese código se borra poco después, aunque se puede recuperar una copia durante un máximo de 30 días.
 Nada de esto contiene las palabras de la criatura ni dice quién envió el aviso.
+Un aviso borrado puede quedar en los servidores y en las copias de seguridad de la empresa que mantiene mi buzón de correo hasta 6 meses más.
 
 **Quién es responsable:** soy la persona responsable de la protección de tus datos, en todos los países; mi nombre y la dirección para escribirme están al principio de esta página.
 
